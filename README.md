@@ -101,28 +101,27 @@ Managed the company's database systems in the IT department.
 </tr>
 </table>
 
-<details>
-<summary><b>Core competencies (click to expand)</b></summary>
+<details open>
+<summary><b>Core competencies</b></summary>
 <br/>
 
-- **Machine Learning:** Scikit-Learn, model training and evaluation
-- **Deep Learning:** PyTorch, TensorFlow / TensorFlow Lite
-- **NLP:** Transformers, BERT models, Aspect-Based Sentiment Analysis
-- **Generative AI & LLM Applications:** RAG pipelines, LangChain, local and hosted inference with Ollama and Groq
-- **Agentic Workflows:** Python agents orchestrated through n8n automation pipelines, connected to Flutter frontends
-- **Vector Databases & Prompt Engineering:** Pinecone, prompt design for LLM applications
-- **Programming:** Python, C, C++ (OOP, Data Structures), Java, C#, JavaScript, Dart, HTML, CSS
-- **Full Stack:** Flutter, React.js, Next.js, Node.js, Express.js (MERN stack), Tailwind CSS, jQuery
-- **Backend Frameworks:** FastAPI, Flask, .NET
-- **Databases:** Oracle SQL, SQL/NoSQL, MongoDB, Firebase
-- **Software Engineering:** Requirements Engineering, Software Design & Analysis, Software Construction, Testing Strategies, Quality Engineering, UML, Project Management (IEEE 1058 SPMP, WBS, RACI, risk management)
-- **DevOps & MLOps:** Docker, Kubernetes deployment, Tomcat server, Vercel, Netlify, Streamlit, n8n, Jenkins
-- **Design:** UI/UX and Human-Computer Interaction (Figma, Canva, Dribbble, Blender)
-- **Testing:** Selenium, JUnit 5, TestNG
-- **Project Management Tools:** Jira, Monday.com, Trello
-- **Networking:** Cisco Packet Tracer
-- **Tools:** Git, GitHub, Linux (Fedora/Ubuntu), VS Code, Postman
-- **Soft Skills:** Creative problem solving, team collaboration, adaptability & self-learning, systems thinking & workflow optimization
+<div align="center">
+
+<img src="./assets/core-ml.svg" width="49%" alt="Machine and deep learning: Scikit-learn, PyTorch, TensorFlow, TensorFlow Lite, Model training, Model evaluation" />
+<img src="./assets/core-nlp.svg" width="49%" alt="Natural language processing: Transformers, BERT models, Aspect-based sentiment analysis" />
+<img src="./assets/core-genai.svg" width="49%" alt="Generative AI and LLMs: LangChain, Ollama, Groq, Pinecone, RAG pipelines, Prompt engineering, Vector databases" />
+<img src="./assets/core-agents.svg" width="49%" alt="Agentic workflows: Python agents, n8n pipelines, Flutter frontends" />
+<img src="./assets/core-programming.svg" width="49%" alt="Programming: Python, C, C++, Java, C#, JavaScript, Dart, HTML, CSS, OOP, Data structures" />
+<img src="./assets/core-fullstack.svg" width="49%" alt="Full stack and backend: Flutter, React, Next.js, Node.js, Express, Tailwind CSS, jQuery, FastAPI, Flask, .NET, MERN stack" />
+<img src="./assets/core-databases.svg" width="49%" alt="Databases: Oracle SQL, MySQL, MongoDB, Firebase, SQL and NoSQL" />
+<img src="./assets/core-devops.svg" width="49%" alt="DevOps and MLOps: Docker, Kubernetes, Jenkins, Tomcat, Vercel, Netlify, Streamlit, n8n" />
+<img src="./assets/core-se.svg" width="49%" alt="Software engineering: Requirements, Design and analysis, Construction, Testing strategies, Quality engineering, UML, IEEE 1058 SPMP, WBS, RACI, Risk management" />
+<img src="./assets/core-design.svg" width="49%" alt="Design: Figma, Canva, Dribbble, Blender, UI/UX, HCI" />
+<img src="./assets/core-testing.svg" width="49%" alt="Testing and project management: Selenium, JUnit 5, TestNG, Jira, monday.com, Trello" />
+<img src="./assets/core-tools.svg" width="49%" alt="Tools and networking: Git, GitHub, Fedora, Ubuntu, VS Code, Postman, Cisco Packet Tracer" />
+<img src="./assets/core-soft.svg" width="99%" alt="Soft skills: Creative problem solving, Team collaboration, Adaptability and self-learning, Systems thinking, Workflow optimization" />
+
+</div>
 
 </details>
 
