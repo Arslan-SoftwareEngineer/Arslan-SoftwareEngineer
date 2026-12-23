@@ -101,7 +101,8 @@ Managed the company's database systems in the IT department.
 </tr>
 </table>
 
-### Core competencies
+## <img src="./assets/h-core.svg" width="100%" alt="Core competencies" />
+
 
 <div align="center">
 
