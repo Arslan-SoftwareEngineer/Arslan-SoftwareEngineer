@@ -65,7 +65,7 @@ Managed the company's database systems in the IT department.
 <table>
 <tr>
 <td width="150"><b>AI and ML</b></td>
-<td><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark&perline=9" height="44" alt="PyTorch, TensorFlow, scikit-learn" /> <img src="./assets/langchain.svg" width="44" height="44" alt="LangChain" /> <img src="./assets/ollama.svg" width="44" height="44" alt="Ollama" /> <img src="./assets/groq.svg" width="44" height="44" alt="Groq" /> <img src="./assets/pinecone.svg" width="44" height="44" alt="Pinecone" /><br/><img src="https://img.shields.io/badge/Transformers-7f1d1d?style=flat-square" height="24" alt="Transformers" /> <img src="https://img.shields.io/badge/BERT-7f1d1d?style=flat-square" height="24" alt="BERT" /> <img src="https://img.shields.io/badge/Aspect--Based%20Sentiment%20Analysis-7f1d1d?style=flat-square" height="24" alt="Aspect-Based Sentiment Analysis" /> <img src="https://img.shields.io/badge/LLMs-7f1d1d?style=flat-square" height="24" alt="LLMs" /> <img src="https://img.shields.io/badge/RAG%20Pipelines-7f1d1d?style=flat-square" height="24" alt="RAG Pipelines" /> <img src="https://img.shields.io/badge/Prompt%20Engineering-7f1d1d?style=flat-square" height="24" alt="Prompt Engineering" /> <img src="https://img.shields.io/badge/Agentic%20Workflows-7f1d1d?style=flat-square" height="24" alt="Agentic Workflows" /></td>
+<td><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark&perline=9" height="44" alt="PyTorch, TensorFlow, scikit-learn" /> <img src="./assets/langchain.svg" width="44" height="44" alt="LangChain" /> <img src="./assets/ollama.svg" width="44" height="44" alt="Ollama" /> <img src="./assets/groq.svg" width="44" height="44" alt="Groq" /> <img src="./assets/pinecone.svg" width="44" height="44" alt="Pinecone" /><br/><img src="./assets/transformers.svg" height="44" alt="Transformers" /> <img src="./assets/bert.svg" height="44" alt="BERT" /> <img src="./assets/absa.svg" height="44" alt="Aspect-Based Sentiment Analysis" /> <img src="./assets/llms.svg" height="44" alt="LLMs" /> <img src="./assets/rag.svg" height="44" alt="RAG Pipelines" /> <img src="./assets/prompt.svg" height="44" alt="Prompt Engineering" /> <img src="./assets/agentic.svg" height="44" alt="Agentic Workflows" /></td>
 </tr>
 <tr>
 <td width="150"><b>Languages</b></td>
@@ -89,7 +89,7 @@ Managed the company's database systems in the IT department.
 </tr>
 <tr>
 <td width="150"><b>Testing</b></td>
-<td><img src="https://skillicons.dev/icons?i=selenium,postman&theme=dark&perline=9" height="44" alt="Selenium, Postman" /> <img src="./assets/junit5.svg" width="44" height="44" alt="JUnit 5" /> <img src="https://img.shields.io/badge/TestNG-7f1d1d?style=flat-square" height="24" alt="TestNG" /></td>
+<td><img src="https://skillicons.dev/icons?i=selenium,postman&theme=dark&perline=9" height="44" alt="Selenium, Postman" /> <img src="./assets/junit5.svg" width="44" height="44" alt="JUnit 5" /> <img src="./assets/testng.svg" height="44" alt="TestNG" /></td>
 </tr>
 <tr>
 <td width="150"><b>Design</b></td>
@@ -97,7 +97,7 @@ Managed the company's database systems in the IT department.
 </tr>
 <tr>
 <td width="150"><b>Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,linux,ubuntu,vscode&theme=dark&perline=9" height="44" alt="Git, GitHub, Linux, Ubuntu, VS Code" /> <img src="./assets/fedora.svg" width="44" height="44" alt="Fedora" /> <img src="./assets/jira.svg" width="44" height="44" alt="Jira" /> <img src="./assets/trello.svg" width="44" height="44" alt="Trello" /> <img src="https://img.shields.io/badge/monday.com-7f1d1d?style=flat-square" height="24" alt="monday.com" /></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,linux,ubuntu,vscode&theme=dark&perline=9" height="44" alt="Git, GitHub, Linux, Ubuntu, VS Code" /> <img src="./assets/fedora.svg" width="44" height="44" alt="Fedora" /> <img src="./assets/jira.svg" width="44" height="44" alt="Jira" /> <img src="./assets/trello.svg" width="44" height="44" alt="Trello" /> <img src="./assets/monday.svg" width="44" height="44" alt="monday.com" /></td>
 </tr>
 </table>
 
